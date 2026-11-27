@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ankita Sharma, Virtual Assistant</title>
+<meta name="description" content="Ankita Sharma, virtual assistant for daily admin, growth outreach, data and research. Hands-on experience in startup lead generation.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#1f3d2b; --ink:#26332b; --rose:#7fae88; --rose-deep:#3f7352;
+  --blush:#efe5cf; --paper:#faf6ea; --line:#dccfb2; --muted:#59635b;
+  --serif:"Young Serif",Georgia,serif; --sans:"Figtree",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:17px/1.65 var(--sans);color:var(--ink);background:var(--paper)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--rose-deep);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--serif);font-weight:400;color:var(--navy);line-height:1.15}
+h2{font-size:clamp(1.8rem,4vw,2.5rem);margin-bottom:12px}
+h3{font-size:1.25rem;margin-bottom:8px}
+p.lead{max-width:60ch;color:var(--muted)}
+section{padding:76px 0}
+
+/* header */
+header{position:sticky;top:0;z-index:5;background:rgba(250,246,234,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-family:var(--serif);font-size:1.15rem;color:var(--navy);text-decoration:none}
+nav a{margin-left:22px;text-decoration:none;font-weight:500;font-size:.95rem;color:var(--muted)}
+nav a:hover{color:var(--navy)}
+.btn{display:inline-block;padding:13px 24px;border-radius:999px;background:var(--navy);color:#fff;text-decoration:none;font-weight:600;border:2px solid var(--navy);cursor:pointer;font:600 1rem var(--sans)}
+.btn:hover{background:var(--rose-deep);border-color:var(--rose-deep)}
+.btn.ghost{background:transparent;color:var(--navy)}
+.btn.ghost:hover{background:var(--navy);color:#fff}
+
+/* hero */
+.hero{padding:84px 0 70px;background:linear-gradient(180deg,var(--blush),var(--paper))}
+.hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(2.4rem,6vw,4rem);margin-bottom:20px}
+.hero p{max-width:50ch;color:var(--muted);margin-bottom:28px}
+.hero .actions{display:flex;gap:12px;flex-wrap:wrap}
+.note{background:#fff;border:1px solid var(--line);border-radius:6px;padding:26px 24px 20px;box-shadow:8px 8px 0 var(--rose);transform:rotate(1.5deg);animation:settle .7s ease-out both}
+@keyframes settle{from{opacity:0;transform:rotate(-3deg) translateY(16px)}to{opacity:1;transform:rotate(1.5deg)}}
+.note h2{font-size:1.15rem;margin-bottom:14px}
+.note ul{list-style:none;padding:0}
+.note li{display:flex;gap:12px;padding:9px 0;border-top:1px dashed var(--line);font-size:.98rem}
+.note li::before{content:"\2713";color:var(--rose-deep);font-weight:700}
+.note small{display:block;margin-top:12px;color:var(--muted);font-size:.85rem}
+
+/* services */
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:0;margin-top:36px;border-top:2px solid var(--navy)}
+.services div{padding:26px 24px 26px 0}
+.services .sub{color:var(--muted);font-size:.97rem;margin-bottom:10px}
+.services ul{padding-left:18px;color:var(--muted)}
+.services li{margin:4px 0}
+.tools{margin-top:30px;padding:20px 24px;background:var(--blush);border-radius:10px}
+.tools strong{color:var(--navy)}
+
+/* steps */
+.how{background:var(--navy);color:#eef1e2}
+.how h2{color:#fff}
+.how .lead{color:#c9d6c3}
+ol.steps{list-style:none;padding:0;margin-top:34px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px;counter-reset:s}
+ol.steps li{counter-increment:s;padding-top:18px;border-top:2px solid var(--rose)}
+ol.steps li::before{content:"Step " counter(s);display:block;color:var(--rose);font-weight:600;margin-bottom:6px}
+ol.steps h3{color:#fff}
+ol.steps p{color:#c9d6c3}
+
+/* work */
+.work{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:22px;margin-top:36px}
+.card{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff}
+.card.wide{grid-column:1/-1}
+.card.side{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,330px) 1fr;align-items:center}
+.card.side .shot{border-bottom:0;border-right:1px solid var(--line)}
+.card.wide .shot{aspect-ratio:auto;display:block;padding:0}
+.shot img{display:block;width:100%;height:auto}
+.shot{aspect-ratio:16/10;overflow:hidden;display:grid;place-items:center;background:var(--blush);color:var(--rose-deep);font-weight:600;text-align:center;padding:16px;border-bottom:1px solid var(--line)}
+.card .body{padding:20px 22px 24px}
+.card p{color:var(--muted);font-size:.97rem}
+.tag{display:inline-block;margin:0 6px 10px 0;padding:2px 10px;border-radius:999px;background:var(--blush);color:var(--rose-deep);font-size:.8rem;font-weight:600}
+.privacy{margin-top:18px;color:var(--muted);font-size:.9rem}
+
+/* about + contact */
+.about{background:var(--blush)}
+.about .wrap{max-width:760px}
+.about p{margin-top:14px;color:var(--ink)}
+.contact .wrap{max-width:760px}
+.mail{margin:22px 0 14px;font-family:var(--serif);font-size:clamp(1.3rem,3.6vw,1.9rem);color:var(--navy);word-break:break-all}
+footer{padding:28px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+
+@media(max-width:780px){
+  .hero .wrap{grid-template-columns:1fr}
+  nav a:not(.btn){display:none}
+  section{padding:56px 0}
+  .card.side{grid-template-columns:1fr}
+  .card.side .shot{border-right:0;border-bottom:1px solid var(--line)}
+}
+@media(prefers-reduced-motion:reduce){.note{animation:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top">Ankita Sharma</a>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#how">How it works</a>
+      <a href="#work">Sample work</a>
+      <a href="#about">About</a>
+      <a class="btn" href="#contact" style="margin-left:22px;padding:8px 18px;color:#fff">Book a call</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <h1>A reliable pair of hands for your admin, growth and data work.</h1>
+      <p>I’m Ankita, a virtual assistant who works in lead generation at a startup. I handle your admin, outreach and data work, so you can focus on the work only you can do.</p>
+      <div class="actions">
+        <a class="btn" href="#contact">Book an intro call</a>
+        <a class="btn ghost" href="#services">See what I handle</a>
+      </div>
+    </div>
+    <aside class="note" aria-label="Example handoff list">
+      <h2>A typical handoff list</h2>
+      <ul>
+        <li>Clear the inbox and draft replies</li>
+        <li>Reschedule Thursday’s meeting</li>
+        <li>Build a lead list of 50 prospects</li>
+        <li>Schedule this week’s LinkedIn posts</li>
+        <li>Send the end-of-day update</li>
+      </ul>
+      <small>Example only. Yours will look different.</small>
+    </aside>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <h2>Jobs you can stop doing yourself</h2>
+    <p class="lead">Choose one area or hand over a whole routine. Every task is tracked, and you get a short update at the end of each day.</p>
+    <div class="services">
+      <div>
+        <h3>Daily admin</h3>
+        <p class="sub">Keep your day running without the back-and-forth.</p>
+        <ul><li>Inbox management</li><li>Calendar and scheduling</li><li>Reminders and follow-ups</li><li>Travel bookings</li></ul>
+      </div>
+      <div>
+        <h3>Growth</h3>
+        <p class="sub">Find the right people, reach out, and stay visible.</p>
+        <ul><li>Lead generation</li><li>LinkedIn outreach</li><li>Social media assistance</li></ul>
+      </div>
+      <div>
+        <h3>Data and research</h3>
+        <p class="sub">Accurate sheets and clear findings you can act on.</p>
+        <ul><li>Data entry</li><li>Research and competitor notes</li><li>Excel and Google Sheets trackers</li></ul>
+      </div>
+    </div>
+    <p class="tools"><strong>Tools I use:</strong> Google Workspace, Excel, Calendly, Zoom, Slack, Loom, Google Analytics.</p>
+  </div>
+</section>
+
+<section class="how" id="how">
+  <div class="wrap">
+    <h2>How we’d work together</h2>
+    <p class="lead">You stay in control of what gets handed over, and when.</p>
+    <ol class="steps">
+      <li><h3>Intro call</h3><p>A 20-minute chat about what’s taking your time and which tools you already use.</p></li>
+      <li><h3>Small trial task</h3><p>We start with one task so you can see my work and how I communicate.</p></li>
+      <li><h3>Ongoing support</h3><p>A set number of hours each month, a daily update, and a weekly check-in.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <h2>Sample work</h2>
+    <p class="lead">A few examples of how I organise outreach, scheduling and onboarding.</p>
+    <div class="work">
+      <article class="card wide">
+        <div class="shot"><img src="lead-tracker-sample.png" alt="Lead tracker spreadsheet with contact method, status, replies and budget columns. Names and contact details are blurred."></div>
+        <div class="body"><span class="tag">Outreach</span><span class="tag">Lead tracking</span>
+          <h3>Outreach lead tracker</h3>
+          <p>One sheet to track every lead: how I contacted them, whether they replied, and their budget.</p></div>
+      </article>
+      <article class="card wide">
+        <div class="shot"><img src="calendar-sample.png" alt="Google Calendar day view with time blocks for lead research, outreach and calls. Names are blurred."></div>
+        <div class="body"><span class="tag">Google Calendar</span><span class="tag">Scheduling</span>
+          <h3>Daily schedule and time blocks</h3>
+          <p>A sample day split into focused slots for research, outreach and calls, with a booked Google Meet.</p></div>
+      </article>
+      <article class="card side">
+        <div class="shot"><img src="client-intake-form-sample.png" alt="Google Form client intake with name, age, gender, email, contact number, preferred contact mode, location and occupation."></div>
+        <div class="body"><span class="tag">Google Forms</span><span class="tag">Onboarding</span>
+          <h3>Client intake form</h3>
+          <p>A form that collects contact details, preferred way to reach them and location, so a new client can be onboarded in one step.</p></div>
+      </article>
+    </div>
+    <p class="privacy">Names and contact details in screenshots are blurred to protect privacy.</p>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <h2>About me</h2>
+    <p>I work in lead generation at a startup. Day to day, I research prospects, reach out by email, calls and social media, and keep every lead tracked from first message to reply.</p>
+    <p>That work has taught me what founders and small teams need most: quick replies, organised follow-ups and clear updates. I’m happy to sign an NDA, and I’ll tell you early if something is unclear or running late.</p>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Tell me what’s on your plate</h2>
+    <p class="lead">Send a short email with the tasks you’d like to hand over and your time zone. I’ll reply within one working day to set up an intro call.</p>
+    <p class="mail" id="email">ankittashrma@gmail.com</p>
+    <button class="btn" id="copy" type="button">Copy email</button>
+    <a class="btn ghost" href="mailto:ankittashrma@gmail.com">Open in mail app</a>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">© 2026 Ankita Sharma, Virtual Assistant</div>
+</footer>
+
+<script>
+document.getElementById("copy").addEventListener("click",function(){
+  var b=this, t=document.getElementById("email").textContent;
+  try{ navigator.clipboard.writeText(t); b.textContent="Copied"; }
+  catch(e){ b.textContent="Copy failed, select the email above"; }
+  setTimeout(function(){ b.textContent="Copy email"; },2000);
+});
+</script>
+</body>
+</html>
